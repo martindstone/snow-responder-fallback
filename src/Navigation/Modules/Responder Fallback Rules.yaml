@@ -1,0 +1,79 @@
+$:
+  action: INSERT_OR_UPDATE
+action: INSERT_OR_UPDATE
+application:
+  $:
+    display_value: PagerDuty Incident Resolution Platform
+  _: 39a9d9664f834e00dd657bb28110c77b
+category: customer
+comments: ""
+name: sys_app_module_4f85ffa441fa1712a2273b337cfeabd4
+payload:
+  record_update:
+    $:
+      sys_domain: global
+      table: sys_app_module
+    sys_app_module:
+      $:
+        action: INSERT_OR_UPDATE
+      active: "true"
+      application:
+        $:
+          display_value: PagerDuty
+        _: eeda99a64f834e00dd657bb28110c748
+      assessment: ""
+      device_type: ""
+      filter: ""
+      hint: ""
+      homepage: ""
+      image: ""
+      link_type: LIST
+      map_page: ""
+      mobile_title: Responder Fallback Rules
+      mobile_view_name: Mobile
+      name: x_pd_integration_responder_fallback
+      order: "3050"
+      override_menu_roles: "false"
+      query: ""
+      report: ""
+      require_confirmation: "true"
+      roles: x_pd_integration.admin
+      sys_class_name: sys_app_module
+      sys_domain: global
+      sys_domain_path: /
+      sys_created_by: pd-responder-fallback
+      sys_created_on: 2026-12-07 04:00:00
+      sys_id: 4f85ffa441fa1712a2273b337cfeabd4
+      sys_mod_count: "0"
+      sys_name: Responder Fallback Rules
+      sys_package:
+        $:
+          display_value: PagerDuty Incident Resolution Platform
+          source: x_pd_integration
+        _: 39a9d9664f834e00dd657bb28110c77b
+      sys_policy: ""
+      sys_scope:
+        $:
+          display_value: PagerDuty Incident Resolution Platform
+        _: 39a9d9664f834e00dd657bb28110c77b
+      sys_update_name: sys_app_module_4f85ffa441fa1712a2273b337cfeabd4
+      sys_updated_by: pd-responder-fallback
+      sys_updated_on: 2026-12-07 04:00:00
+      sys_overrides: ""
+      timeline_page: ""
+      title: Responder Fallback Rules
+      uncancelable: "false"
+      view_name: ""
+      window_name: ""
+replace_on_upgrade: "false"
+sys_mod_count: "0"
+table: x_pd_integration_responder_fallback
+target_name: Responder Fallback Rules
+type: Module
+update_domain: global
+update_guid: fc13482f94c8556ae9eff26901c9d561
+update_guid_history: fc13482f94c8556ae9eff26901c9d561:0
+update_set:
+  $:
+    display_value: ""
+view: ""

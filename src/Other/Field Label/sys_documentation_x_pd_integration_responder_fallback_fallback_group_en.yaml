@@ -1,0 +1,62 @@
+$:
+  action: INSERT_OR_UPDATE
+action: INSERT_OR_UPDATE
+application:
+  $:
+    display_value: PagerDuty Incident Resolution Platform
+  _: 39a9d9664f834e00dd657bb28110c77b
+category: customer
+comments: ""
+name: sys_documentation_x_pd_integration_responder_fallback_fallback_group_en
+payload:
+  record_update:
+    sys_documentation:
+      $:
+        element: fallback_group
+        label: Fallback group
+        language: en
+        table: x_pd_integration_responder_fallback
+      sys_documentation:
+        $:
+          action: INSERT_OR_UPDATE
+        element: fallback_group
+        help: ""
+        hint: Request this group's PagerDuty escalation policy. Leave empty to use a
+          PagerDuty escalation policy ID instead.
+        label: Fallback group
+        language: en
+        name: x_pd_integration_responder_fallback
+        plural: Fallback groups
+        sys_class_name: sys_documentation
+        sys_created_by: pd-responder-fallback
+        sys_created_on: 2026-12-07 04:00:00
+        sys_id: 03d76d6ba8c2f2b2c31a5dba64d96500
+        sys_mod_count: "0"
+        sys_name: Fallback group
+        sys_package:
+          $:
+            display_value: PagerDuty Incident Resolution Platform
+            source: x_pd_integration
+          _: 39a9d9664f834e00dd657bb28110c77b
+        sys_policy: ""
+        sys_scope:
+          $:
+            display_value: PagerDuty Incident Resolution Platform
+          _: 39a9d9664f834e00dd657bb28110c77b
+        sys_update_name: sys_documentation_x_pd_integration_responder_fallback_fallback_group_en
+        sys_updated_by: pd-responder-fallback
+        sys_updated_on: 2026-12-07 04:00:00
+        url: ""
+        url_target: ""
+replace_on_upgrade: "false"
+sys_mod_count: "0"
+table: x_pd_integration_responder_fallback
+target_name: PagerDuty Responder Fallback Rules.Fallback group
+type: Field Label
+update_domain: global
+update_guid: 6ca5a2918d13f9dd9a338732f101f391
+update_guid_history: 6ca5a2918d13f9dd9a338732f101f391:0
+update_set:
+  $:
+    display_value: ""
+view: ""

@@ -1,0 +1,12 @@
+{
+ "id": "PYG5NYO",
+ "num_loops": 0,
+ "escalation_rules": [
+  {
+   "escalation_delay_in_minutes": 5
+  },
+  {
+   "escalation_delay_in_minutes": 10
+  }
+ ]
+}

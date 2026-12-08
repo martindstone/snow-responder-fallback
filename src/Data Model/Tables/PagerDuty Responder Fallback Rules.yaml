@@ -1,0 +1,73 @@
+$:
+  action: INSERT_OR_UPDATE
+action: INSERT_OR_UPDATE
+application:
+  $:
+    display_value: PagerDuty Incident Resolution Platform
+  _: 39a9d9664f834e00dd657bb28110c77b
+category: customer
+comments: ""
+name: sys_db_object_a481393009ca8f0f5728d47fb7d9bea4
+payload:
+  record_update:
+    $:
+      table: sys_db_object
+    sys_db_object:
+      $:
+        action: INSERT_OR_UPDATE
+      access: public
+      actions_access: "false"
+      alter_access: "false"
+      client_scripts_access: "false"
+      configuration_access: "false"
+      create_access: "false"
+      create_access_controls: "true"
+      delete_access: "false"
+      extension_model: ""
+      is_extendable: "false"
+      label: PagerDuty Responder Fallback Rules
+      live_feed_enabled: "false"
+      name: x_pd_integration_responder_fallback
+      provider_class: ""
+      read_access: "true"
+      super_class: ""
+      sys_class_code: ""
+      sys_class_name: sys_db_object
+      sys_class_path: ""
+      sys_created_by: pd-responder-fallback
+      sys_created_on: 2026-12-07 04:00:00
+      sys_id: a481393009ca8f0f5728d47fb7d9bea4
+      sys_mod_count: "0"
+      sys_name: PagerDuty Responder Fallback Rules
+      sys_package:
+        $:
+          display_value: PagerDuty Incident Resolution Platform
+          source: x_pd_integration
+        _: 39a9d9664f834e00dd657bb28110c77b
+      sys_policy: ""
+      sys_scope:
+        $:
+          display_value: PagerDuty Incident Resolution Platform
+        _: 39a9d9664f834e00dd657bb28110c77b
+      sys_update_name: sys_db_object_a481393009ca8f0f5728d47fb7d9bea4
+      sys_updated_by: pd-responder-fallback
+      sys_updated_on: 2026-12-07 04:00:00
+      update_access: "false"
+      user_role:
+        $:
+          display_value: x_pd_integration.admin
+          name: x_pd_integration.admin
+        _: f2d919a64f834e00dd657bb28110c7fd
+      ws_access: "true"
+replace_on_upgrade: "false"
+sys_mod_count: "0"
+table: x_pd_integration_responder_fallback
+target_name: PagerDuty Responder Fallback Rules
+type: Table
+update_domain: global
+update_guid: 17eda8c2ff973e8ba9969c074c4aa863
+update_guid_history: 17eda8c2ff973e8ba9969c074c4aa863:0
+update_set:
+  $:
+    display_value: ""
+view: ""

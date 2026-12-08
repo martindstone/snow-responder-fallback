@@ -1,0 +1,41 @@
+$:
+  action: INSERT_OR_UPDATE
+application:
+  _: 39a9d9664f834e00dd657bb28110c77b
+  $:
+    display_value: PagerDuty Incident Resolution Platform
+application_name: PagerDuty Incident Resolution Platform
+application_scope: x_pd_integration
+application_version: 1.0.0
+collisions: ""
+commit_date: ""
+deleted: ""
+description: "Requests a fallback escalation policy when a PagerDuty responder request runs out with nobody accepting (overlay for the PagerDuty integration)"
+inserted: ""
+name: PagerDuty Responder Fallback v0.1.1
+origin_sys_id: ""
+parent:
+  $:
+    display_value: ""
+release_date: ""
+remote_base_update_set:
+  $:
+    display_value: ""
+remote_parent_id: ""
+remote_sys_id: 9a331e4ee9ca6c1d735c1ef8508a447b
+state: loaded
+summary: ""
+sys_class_name: sys_remote_update_set
+sys_created_by: pd-responder-fallback
+sys_created_on: 2026-12-07 04:00:00
+sys_id: 5793eb2d4259dbe65d79c505dc33f8b1
+sys_mod_count: "0"
+sys_updated_by: pd-responder-fallback
+sys_updated_on: 2026-12-07 04:00:00
+update_set:
+  $:
+    display_value: ""
+update_source:
+  $:
+    display_value: ""
+updated: ""

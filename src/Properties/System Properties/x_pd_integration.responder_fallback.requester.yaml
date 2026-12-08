@@ -1,0 +1,59 @@
+$:
+  action: INSERT_OR_UPDATE
+action: INSERT_OR_UPDATE
+application:
+  $:
+    display_value: PagerDuty Incident Resolution Platform
+  _: 39a9d9664f834e00dd657bb28110c77b
+category: customer
+comments: ""
+name: sys_properties_9fee9dea7b7915f20f47492caa48ce30
+payload:
+  record_update:
+    $:
+      table: sys_properties
+    sys_properties:
+      $:
+        action: INSERT_OR_UPDATE
+      choices: ""
+      description: "Responder fallback: PagerDuty user id shown as the requester of
+        fallback responder requests. Blank: x_pd_integration.default_user."
+      ignore_cache: "false"
+      is_private: "false"
+      name: x_pd_integration.responder_fallback.requester
+      read_roles: ""
+      suffix: responder_fallback.requester
+      type: string
+      value: ""
+      write_roles: ""
+      sys_class_name: sys_properties
+      sys_created_by: pd-responder-fallback
+      sys_created_on: 2026-12-07 04:00:00
+      sys_id: 9fee9dea7b7915f20f47492caa48ce30
+      sys_mod_count: "0"
+      sys_name: x_pd_integration.responder_fallback.requester
+      sys_package:
+        $:
+          display_value: PagerDuty Incident Resolution Platform
+          source: x_pd_integration
+        _: 39a9d9664f834e00dd657bb28110c77b
+      sys_policy: ""
+      sys_scope:
+        $:
+          display_value: PagerDuty Incident Resolution Platform
+        _: 39a9d9664f834e00dd657bb28110c77b
+      sys_update_name: sys_properties_9fee9dea7b7915f20f47492caa48ce30
+      sys_updated_by: pd-responder-fallback
+      sys_updated_on: 2026-12-07 04:00:00
+replace_on_upgrade: "false"
+sys_mod_count: "0"
+table: ""
+target_name: x_pd_integration.responder_fallback.requester
+type: System Property
+update_domain: global
+update_guid: 08b58fe034277469a32bef43ec9a6205
+update_guid_history: 08b58fe034277469a32bef43ec9a6205:0
+update_set:
+  $:
+    display_value: ""
+view: ""

@@ -1,0 +1,59 @@
+$:
+  action: INSERT_OR_UPDATE
+action: INSERT_OR_UPDATE
+application:
+  $:
+    display_value: PagerDuty Incident Resolution Platform
+  _: 39a9d9664f834e00dd657bb28110c77b
+category: customer
+comments: ""
+name: sys_properties_0f73b02c5d460836accb516d0b19a91e
+payload:
+  record_update:
+    $:
+      table: sys_properties
+    sys_properties:
+      $:
+        action: INSERT_OR_UPDATE
+      choices: ""
+      description: "Responder fallback: seconds after a responder request should have
+        run out before checking it."
+      ignore_cache: "false"
+      is_private: "false"
+      name: x_pd_integration.responder_fallback.buffer_seconds
+      read_roles: ""
+      suffix: responder_fallback.buffer_seconds
+      type: integer
+      value: "120"
+      write_roles: ""
+      sys_class_name: sys_properties
+      sys_created_by: pd-responder-fallback
+      sys_created_on: 2026-12-07 04:00:00
+      sys_id: 0f73b02c5d460836accb516d0b19a91e
+      sys_mod_count: "0"
+      sys_name: x_pd_integration.responder_fallback.buffer_seconds
+      sys_package:
+        $:
+          display_value: PagerDuty Incident Resolution Platform
+          source: x_pd_integration
+        _: 39a9d9664f834e00dd657bb28110c77b
+      sys_policy: ""
+      sys_scope:
+        $:
+          display_value: PagerDuty Incident Resolution Platform
+        _: 39a9d9664f834e00dd657bb28110c77b
+      sys_update_name: sys_properties_0f73b02c5d460836accb516d0b19a91e
+      sys_updated_by: pd-responder-fallback
+      sys_updated_on: 2026-12-07 04:00:00
+replace_on_upgrade: "false"
+sys_mod_count: "0"
+table: ""
+target_name: x_pd_integration.responder_fallback.buffer_seconds
+type: System Property
+update_domain: global
+update_guid: f6cc3ed4b1dbf85f4657f0b51dca2684
+update_guid_history: f6cc3ed4b1dbf85f4657f0b51dca2684:0
+update_set:
+  $:
+    display_value: ""
+view: ""

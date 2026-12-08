@@ -1,0 +1,58 @@
+$:
+  action: INSERT_OR_UPDATE
+action: INSERT_OR_UPDATE
+application:
+  $:
+    display_value: PagerDuty Incident Resolution Platform
+  _: 39a9d9664f834e00dd657bb28110c77b
+category: customer
+comments: ""
+name: sysevent_register_9295359f539f39b47956091e8850ca40
+payload:
+  record_update:
+    $:
+      table: sysevent_register
+    sysevent_register:
+      $:
+        action: INSERT_OR_UPDATE
+      caller_access: ""
+      derived_priority: "100"
+      description: "A responder fallback check is due (record: PagerDuty Responder
+        Fallback Check; parm1: attempt number)"
+      event_name: x_pd_integration.responder_fallback_due
+      fired_by: PagerDutyResponderFallback
+      priority: "100"
+      queue: ""
+      suffix: responder_fallback_due
+      sys_class_name: sysevent_register
+      sys_created_by: pd-responder-fallback
+      sys_created_on: 2026-12-07 04:00:00
+      sys_id: 9295359f539f39b47956091e8850ca40
+      sys_mod_count: "0"
+      sys_name: x_pd_integration.responder_fallback_due
+      sys_package:
+        $:
+          display_value: PagerDuty Incident Resolution Platform
+          source: x_pd_integration
+        _: 39a9d9664f834e00dd657bb28110c77b
+      sys_policy: ""
+      sys_scope:
+        $:
+          display_value: PagerDuty Incident Resolution Platform
+        _: 39a9d9664f834e00dd657bb28110c77b
+      sys_update_name: sysevent_register_9295359f539f39b47956091e8850ca40
+      sys_updated_by: pd-responder-fallback
+      sys_updated_on: 2026-12-07 04:00:00
+      table: x_pd_integration_responder_fallback_check
+replace_on_upgrade: "false"
+sys_mod_count: "0"
+table: ""
+target_name: x_pd_integration.responder_fallback_due
+type: Event Registration
+update_domain: global
+update_guid: a8375ea9de89647ca0f3b69111bdd203
+update_guid_history: a8375ea9de89647ca0f3b69111bdd203:0
+update_set:
+  $:
+    display_value: ""
+view: ""

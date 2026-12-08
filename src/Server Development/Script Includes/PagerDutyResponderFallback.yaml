@@ -1,0 +1,60 @@
+$:
+  action: INSERT_OR_UPDATE
+action: INSERT_OR_UPDATE
+application:
+  $:
+    display_value: PagerDuty Incident Resolution Platform
+  _: 39a9d9664f834e00dd657bb28110c77b
+category: customer
+comments: ""
+name: sys_script_include_a2aceb9eb95ec026902c7163c6b24040
+payload:
+  record_update:
+    $:
+      table: sys_script_include
+    sys_script_include:
+      $:
+        action: INSERT_OR_UPDATE
+      access: package_private
+      active: "true"
+      api_name: x_pd_integration.PagerDutyResponderFallback
+      caller_access: ""
+      client_callable: "false"
+      description: Requests a fallback escalation policy when a PagerDuty responder
+        request runs out with nobody accepting
+      mobile_callable: "false"
+      name: PagerDutyResponderFallback
+      sandbox_callable: "false"
+      script:
+        $ref: PagerDutyResponderFallback.js
+      sys_class_name: sys_script_include
+      sys_created_by: pd-responder-fallback
+      sys_created_on: 2026-12-07 04:00:00
+      sys_id: a2aceb9eb95ec026902c7163c6b24040
+      sys_mod_count: "0"
+      sys_name: PagerDutyResponderFallback
+      sys_package:
+        $:
+          display_value: PagerDuty Incident Resolution Platform
+          source: x_pd_integration
+        _: 39a9d9664f834e00dd657bb28110c77b
+      sys_policy: ""
+      sys_scope:
+        $:
+          display_value: PagerDuty Incident Resolution Platform
+        _: 39a9d9664f834e00dd657bb28110c77b
+      sys_update_name: sys_script_include_a2aceb9eb95ec026902c7163c6b24040
+      sys_updated_by: pd-responder-fallback
+      sys_updated_on: 2026-12-07 04:00:00
+replace_on_upgrade: "false"
+sys_mod_count: "0"
+table: ""
+target_name: PagerDutyResponderFallback
+type: Script Include
+update_domain: global
+update_guid: 541afd8aa77bcdfb9fd846cfe082fc90
+update_guid_history: 541afd8aa77bcdfb9fd846cfe082fc90:0
+update_set:
+  $:
+    display_value: ""
+view: ""

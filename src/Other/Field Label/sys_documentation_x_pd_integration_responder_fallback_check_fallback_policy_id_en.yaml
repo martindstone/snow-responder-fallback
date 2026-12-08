@@ -1,0 +1,61 @@
+$:
+  action: INSERT_OR_UPDATE
+action: INSERT_OR_UPDATE
+application:
+  $:
+    display_value: PagerDuty Incident Resolution Platform
+  _: 39a9d9664f834e00dd657bb28110c77b
+category: customer
+comments: ""
+name: sys_documentation_x_pd_integration_responder_fallback_check_fallback_policy_id_en
+payload:
+  record_update:
+    sys_documentation:
+      $:
+        element: fallback_policy_id
+        label: Fallback escalation policy ID
+        language: en
+        table: x_pd_integration_responder_fallback_check
+      sys_documentation:
+        $:
+          action: INSERT_OR_UPDATE
+        element: fallback_policy_id
+        help: ""
+        hint: ""
+        label: Fallback escalation policy ID
+        language: en
+        name: x_pd_integration_responder_fallback_check
+        plural: Fallback escalation policy IDs
+        sys_class_name: sys_documentation
+        sys_created_by: pd-responder-fallback
+        sys_created_on: 2026-12-07 04:00:00
+        sys_id: 49ef85aba87d3cde360264c3a8ba7c83
+        sys_mod_count: "0"
+        sys_name: Fallback escalation policy ID
+        sys_package:
+          $:
+            display_value: PagerDuty Incident Resolution Platform
+            source: x_pd_integration
+          _: 39a9d9664f834e00dd657bb28110c77b
+        sys_policy: ""
+        sys_scope:
+          $:
+            display_value: PagerDuty Incident Resolution Platform
+          _: 39a9d9664f834e00dd657bb28110c77b
+        sys_update_name: sys_documentation_x_pd_integration_responder_fallback_check_fallback_policy_id_en
+        sys_updated_by: pd-responder-fallback
+        sys_updated_on: 2026-12-07 04:00:00
+        url: ""
+        url_target: ""
+replace_on_upgrade: "false"
+sys_mod_count: "0"
+table: x_pd_integration_responder_fallback_check
+target_name: PagerDuty Responder Fallback Checks.Fallback escalation policy ID
+type: Field Label
+update_domain: global
+update_guid: a7dfa2e6a940bcbbb90b9e36bcb17ea9
+update_guid_history: a7dfa2e6a940bcbbb90b9e36bcb17ea9:0
+update_set:
+  $:
+    display_value: ""
+view: ""

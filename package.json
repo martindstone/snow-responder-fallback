@@ -1,0 +1,18 @@
+{
+  "name": "pd-responder-fallback",
+  "version": "0.1.1",
+  "private": true,
+  "description": "When a PagerDuty responder request to an escalation policy runs out with nobody accepting, request the fallback configured in ServiceNow.",
+  "scripts": {
+    "test": "mocha --reporter spec test/*.test.js",
+    "sync-src": "node scripts/sync-to-src.js",
+    "package": "node scripts/sync-to-src.js && node scripts/package.js"
+  },
+  "devDependencies": {
+    "mocha": "^10.7.3"
+  },
+  "dependencies": {
+    "xml2js": "0.5.0",
+    "yaml": "1.10.2"
+  }
+}

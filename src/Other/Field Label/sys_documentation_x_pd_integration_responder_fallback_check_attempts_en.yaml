@@ -1,0 +1,61 @@
+$:
+  action: INSERT_OR_UPDATE
+action: INSERT_OR_UPDATE
+application:
+  $:
+    display_value: PagerDuty Incident Resolution Platform
+  _: 39a9d9664f834e00dd657bb28110c77b
+category: customer
+comments: ""
+name: sys_documentation_x_pd_integration_responder_fallback_check_attempts_en
+payload:
+  record_update:
+    sys_documentation:
+      $:
+        element: attempts
+        label: Attempts
+        language: en
+        table: x_pd_integration_responder_fallback_check
+      sys_documentation:
+        $:
+          action: INSERT_OR_UPDATE
+        element: attempts
+        help: ""
+        hint: ""
+        label: Attempts
+        language: en
+        name: x_pd_integration_responder_fallback_check
+        plural: Attemptss
+        sys_class_name: sys_documentation
+        sys_created_by: pd-responder-fallback
+        sys_created_on: 2026-12-07 04:00:00
+        sys_id: 7e67d159d45436ec8d78b4e9d85794f0
+        sys_mod_count: "0"
+        sys_name: Attempts
+        sys_package:
+          $:
+            display_value: PagerDuty Incident Resolution Platform
+            source: x_pd_integration
+          _: 39a9d9664f834e00dd657bb28110c77b
+        sys_policy: ""
+        sys_scope:
+          $:
+            display_value: PagerDuty Incident Resolution Platform
+          _: 39a9d9664f834e00dd657bb28110c77b
+        sys_update_name: sys_documentation_x_pd_integration_responder_fallback_check_attempts_en
+        sys_updated_by: pd-responder-fallback
+        sys_updated_on: 2026-12-07 04:00:00
+        url: ""
+        url_target: ""
+replace_on_upgrade: "false"
+sys_mod_count: "0"
+table: x_pd_integration_responder_fallback_check
+target_name: PagerDuty Responder Fallback Checks.Attempts
+type: Field Label
+update_domain: global
+update_guid: ccb07c4982e72caef22ef858013bce62
+update_guid_history: ccb07c4982e72caef22ef858013bce62:0
+update_set:
+  $:
+    display_value: ""
+view: ""

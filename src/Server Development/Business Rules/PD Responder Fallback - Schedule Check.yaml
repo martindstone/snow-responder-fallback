@@ -1,0 +1,84 @@
+$:
+  action: INSERT_OR_UPDATE
+action: INSERT_OR_UPDATE
+application:
+  $:
+    display_value: PagerDuty Incident Resolution Platform
+  _: 39a9d9664f834e00dd657bb28110c77b
+category: customer
+comments: ""
+name: sys_script_839e2e52b5a506effb007068c3ece26c
+payload:
+  record_update:
+    $:
+      sys_domain: global
+      table: sys_script
+    sys_script:
+      $:
+        action: INSERT_OR_UPDATE
+      abort_action: "false"
+      access: package_private
+      action_delete: "false"
+      action_insert: "true"
+      action_query: "false"
+      action_update: "false"
+      active: "true"
+      add_message: "false"
+      advanced: "true"
+      change_fields: "false"
+      client_callable: "false"
+      collection: x_pd_integration_pagerduty_response_requests_import
+      condition: "!current.incident.nil() && !current.pd_group_id.nil()"
+      description: "A responder request webhook arrived: if it is a new request to a
+        policy with a fallback rule, schedule the check for when it would run
+        out."
+      execute_function: "false"
+      is_rest: "false"
+      message: ""
+      name: PD Responder Fallback - Schedule Check
+      order: "200"
+      priority: "100"
+      rest_method: ""
+      rest_method_text: ""
+      rest_service: ""
+      rest_service_text: ""
+      rest_variables: ""
+      role_conditions: ""
+      script:
+        $ref: PD Responder Fallback - Schedule Check.js
+      sys_class_name: sys_script
+      sys_domain: global
+      sys_domain_path: /
+      sys_created_by: pd-responder-fallback
+      sys_created_on: 2026-12-07 04:00:00
+      sys_id: 839e2e52b5a506effb007068c3ece26c
+      sys_mod_count: "0"
+      sys_name: PD Responder Fallback - Schedule Check
+      sys_package:
+        $:
+          display_value: PagerDuty Incident Resolution Platform
+          source: x_pd_integration
+        _: 39a9d9664f834e00dd657bb28110c77b
+      sys_policy: ""
+      sys_scope:
+        $:
+          display_value: PagerDuty Incident Resolution Platform
+        _: 39a9d9664f834e00dd657bb28110c77b
+      sys_update_name: sys_script_839e2e52b5a506effb007068c3ece26c
+      sys_updated_by: pd-responder-fallback
+      sys_updated_on: 2026-12-07 04:00:00
+      sys_overrides: ""
+      template: ""
+      when: async
+replace_on_upgrade: "false"
+sys_mod_count: "0"
+table: x_pd_integration_pagerduty_response_requests_import
+target_name: PD Responder Fallback - Schedule Check
+type: Business Rule
+update_domain: global
+update_guid: 3a7b40e1464b0c325464e953efb8e4e1
+update_guid_history: 3a7b40e1464b0c325464e953efb8e4e1:0
+update_set:
+  $:
+    display_value: ""
+view: ""

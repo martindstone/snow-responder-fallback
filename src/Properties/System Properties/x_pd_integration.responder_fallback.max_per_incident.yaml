@@ -1,0 +1,59 @@
+$:
+  action: INSERT_OR_UPDATE
+action: INSERT_OR_UPDATE
+application:
+  $:
+    display_value: PagerDuty Incident Resolution Platform
+  _: 39a9d9664f834e00dd657bb28110c77b
+category: customer
+comments: ""
+name: sys_properties_62af9c41ccf9bcecf3a7b77379c7a1de
+payload:
+  record_update:
+    $:
+      table: sys_properties
+    sys_properties:
+      $:
+        action: INSERT_OR_UPDATE
+      choices: ""
+      description: "Responder fallback: most fallback requests made on one PagerDuty
+        incident. Stops chains such as A -> B -> A from looping."
+      ignore_cache: "false"
+      is_private: "false"
+      name: x_pd_integration.responder_fallback.max_per_incident
+      read_roles: ""
+      suffix: responder_fallback.max_per_incident
+      type: integer
+      value: "3"
+      write_roles: ""
+      sys_class_name: sys_properties
+      sys_created_by: pd-responder-fallback
+      sys_created_on: 2026-12-07 04:00:00
+      sys_id: 62af9c41ccf9bcecf3a7b77379c7a1de
+      sys_mod_count: "0"
+      sys_name: x_pd_integration.responder_fallback.max_per_incident
+      sys_package:
+        $:
+          display_value: PagerDuty Incident Resolution Platform
+          source: x_pd_integration
+        _: 39a9d9664f834e00dd657bb28110c77b
+      sys_policy: ""
+      sys_scope:
+        $:
+          display_value: PagerDuty Incident Resolution Platform
+        _: 39a9d9664f834e00dd657bb28110c77b
+      sys_update_name: sys_properties_62af9c41ccf9bcecf3a7b77379c7a1de
+      sys_updated_by: pd-responder-fallback
+      sys_updated_on: 2026-12-07 04:00:00
+replace_on_upgrade: "false"
+sys_mod_count: "0"
+table: ""
+target_name: x_pd_integration.responder_fallback.max_per_incident
+type: System Property
+update_domain: global
+update_guid: 76b1f5935d731a8115a4d48f214b5e02
+update_guid_history: 76b1f5935d731a8115a4d48f214b5e02:0
+update_set:
+  $:
+    display_value: ""
+view: ""

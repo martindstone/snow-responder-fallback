@@ -1,0 +1,61 @@
+$:
+  action: INSERT_OR_UPDATE
+action: INSERT_OR_UPDATE
+application:
+  $:
+    display_value: PagerDuty Incident Resolution Platform
+  _: 39a9d9664f834e00dd657bb28110c77b
+category: customer
+comments: ""
+name: sys_documentation_x_pd_integration_responder_fallback_check_pd_incident_id_en
+payload:
+  record_update:
+    sys_documentation:
+      $:
+        element: pd_incident_id
+        label: PagerDuty incident ID
+        language: en
+        table: x_pd_integration_responder_fallback_check
+      sys_documentation:
+        $:
+          action: INSERT_OR_UPDATE
+        element: pd_incident_id
+        help: ""
+        hint: ""
+        label: PagerDuty incident ID
+        language: en
+        name: x_pd_integration_responder_fallback_check
+        plural: PagerDuty incident IDs
+        sys_class_name: sys_documentation
+        sys_created_by: pd-responder-fallback
+        sys_created_on: 2026-12-07 04:00:00
+        sys_id: 1fcf2da549f8fd55da8f5876358efe7e
+        sys_mod_count: "0"
+        sys_name: PagerDuty incident ID
+        sys_package:
+          $:
+            display_value: PagerDuty Incident Resolution Platform
+            source: x_pd_integration
+          _: 39a9d9664f834e00dd657bb28110c77b
+        sys_policy: ""
+        sys_scope:
+          $:
+            display_value: PagerDuty Incident Resolution Platform
+          _: 39a9d9664f834e00dd657bb28110c77b
+        sys_update_name: sys_documentation_x_pd_integration_responder_fallback_check_pd_incident_id_en
+        sys_updated_by: pd-responder-fallback
+        sys_updated_on: 2026-12-07 04:00:00
+        url: ""
+        url_target: ""
+replace_on_upgrade: "false"
+sys_mod_count: "0"
+table: x_pd_integration_responder_fallback_check
+target_name: PagerDuty Responder Fallback Checks.PagerDuty incident ID
+type: Field Label
+update_domain: global
+update_guid: 45969d7d81e1c8d2ecf81229a337b240
+update_guid_history: 45969d7d81e1c8d2ecf81229a337b240:0
+update_set:
+  $:
+    display_value: ""
+view: ""

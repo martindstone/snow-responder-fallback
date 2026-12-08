@@ -1,0 +1,79 @@
+$:
+  action: INSERT_OR_UPDATE
+action: INSERT_OR_UPDATE
+application:
+  $:
+    display_value: PagerDuty Incident Resolution Platform
+  _: 39a9d9664f834e00dd657bb28110c77b
+category: customer
+comments: ""
+name: sys_app_module_74100936534e9f84372fbc03be9a7fbd
+payload:
+  record_update:
+    $:
+      sys_domain: global
+      table: sys_app_module
+    sys_app_module:
+      $:
+        action: INSERT_OR_UPDATE
+      active: "true"
+      application:
+        $:
+          display_value: PagerDuty
+        _: eeda99a64f834e00dd657bb28110c748
+      assessment: ""
+      device_type: ""
+      filter: ""
+      hint: ""
+      homepage: ""
+      image: ""
+      link_type: LIST
+      map_page: ""
+      mobile_title: Responder Fallback Checks
+      mobile_view_name: Mobile
+      name: x_pd_integration_responder_fallback_check
+      order: "3051"
+      override_menu_roles: "false"
+      query: ""
+      report: ""
+      require_confirmation: "true"
+      roles: x_pd_integration.admin
+      sys_class_name: sys_app_module
+      sys_domain: global
+      sys_domain_path: /
+      sys_created_by: pd-responder-fallback
+      sys_created_on: 2026-12-07 04:00:00
+      sys_id: 74100936534e9f84372fbc03be9a7fbd
+      sys_mod_count: "0"
+      sys_name: Responder Fallback Checks
+      sys_package:
+        $:
+          display_value: PagerDuty Incident Resolution Platform
+          source: x_pd_integration
+        _: 39a9d9664f834e00dd657bb28110c77b
+      sys_policy: ""
+      sys_scope:
+        $:
+          display_value: PagerDuty Incident Resolution Platform
+        _: 39a9d9664f834e00dd657bb28110c77b
+      sys_update_name: sys_app_module_74100936534e9f84372fbc03be9a7fbd
+      sys_updated_by: pd-responder-fallback
+      sys_updated_on: 2026-12-07 04:00:00
+      sys_overrides: ""
+      timeline_page: ""
+      title: Responder Fallback Checks
+      uncancelable: "false"
+      view_name: ""
+      window_name: ""
+replace_on_upgrade: "false"
+sys_mod_count: "0"
+table: x_pd_integration_responder_fallback_check
+target_name: Responder Fallback Checks
+type: Module
+update_domain: global
+update_guid: 83b32a51df6645ecf3b3b99a175a7892
+update_guid_history: 83b32a51df6645ecf3b3b99a175a7892:0
+update_set:
+  $:
+    display_value: ""
+view: ""

@@ -1,0 +1,61 @@
+$:
+  action: INSERT_OR_UPDATE
+action: INSERT_OR_UPDATE
+application:
+  $:
+    display_value: PagerDuty Incident Resolution Platform
+  _: 39a9d9664f834e00dd657bb28110c77b
+category: customer
+comments: ""
+name: sys_documentation_x_pd_integration_responder_fallback_check_due_en
+payload:
+  record_update:
+    sys_documentation:
+      $:
+        element: due
+        label: Check due
+        language: en
+        table: x_pd_integration_responder_fallback_check
+      sys_documentation:
+        $:
+          action: INSERT_OR_UPDATE
+        element: due
+        help: ""
+        hint: ""
+        label: Check due
+        language: en
+        name: x_pd_integration_responder_fallback_check
+        plural: Check dues
+        sys_class_name: sys_documentation
+        sys_created_by: pd-responder-fallback
+        sys_created_on: 2026-12-07 04:00:00
+        sys_id: b2baad32c8d3afd4133039a3c4ebf65a
+        sys_mod_count: "0"
+        sys_name: Check due
+        sys_package:
+          $:
+            display_value: PagerDuty Incident Resolution Platform
+            source: x_pd_integration
+          _: 39a9d9664f834e00dd657bb28110c77b
+        sys_policy: ""
+        sys_scope:
+          $:
+            display_value: PagerDuty Incident Resolution Platform
+          _: 39a9d9664f834e00dd657bb28110c77b
+        sys_update_name: sys_documentation_x_pd_integration_responder_fallback_check_due_en
+        sys_updated_by: pd-responder-fallback
+        sys_updated_on: 2026-12-07 04:00:00
+        url: ""
+        url_target: ""
+replace_on_upgrade: "false"
+sys_mod_count: "0"
+table: x_pd_integration_responder_fallback_check
+target_name: PagerDuty Responder Fallback Checks.Check due
+type: Field Label
+update_domain: global
+update_guid: 1d62fe0dabfdda3da29eac53305abdb3
+update_guid_history: 1d62fe0dabfdda3da29eac53305abdb3:0
+update_set:
+  $:
+    display_value: ""
+view: ""

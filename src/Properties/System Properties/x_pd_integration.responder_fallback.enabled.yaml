@@ -1,0 +1,59 @@
+$:
+  action: INSERT_OR_UPDATE
+action: INSERT_OR_UPDATE
+application:
+  $:
+    display_value: PagerDuty Incident Resolution Platform
+  _: 39a9d9664f834e00dd657bb28110c77b
+category: customer
+comments: ""
+name: sys_properties_da4cbabd79c92a75e6565801c5e9936f
+payload:
+  record_update:
+    $:
+      table: sys_properties
+    sys_properties:
+      $:
+        action: INSERT_OR_UPDATE
+      choices: ""
+      description: "Responder fallback: false stops new fallback requests (checks
+        still run and record why they skipped)."
+      ignore_cache: "false"
+      is_private: "false"
+      name: x_pd_integration.responder_fallback.enabled
+      read_roles: ""
+      suffix: responder_fallback.enabled
+      type: boolean
+      value: "true"
+      write_roles: ""
+      sys_class_name: sys_properties
+      sys_created_by: pd-responder-fallback
+      sys_created_on: 2026-12-07 04:00:00
+      sys_id: da4cbabd79c92a75e6565801c5e9936f
+      sys_mod_count: "0"
+      sys_name: x_pd_integration.responder_fallback.enabled
+      sys_package:
+        $:
+          display_value: PagerDuty Incident Resolution Platform
+          source: x_pd_integration
+        _: 39a9d9664f834e00dd657bb28110c77b
+      sys_policy: ""
+      sys_scope:
+        $:
+          display_value: PagerDuty Incident Resolution Platform
+        _: 39a9d9664f834e00dd657bb28110c77b
+      sys_update_name: sys_properties_da4cbabd79c92a75e6565801c5e9936f
+      sys_updated_by: pd-responder-fallback
+      sys_updated_on: 2026-12-07 04:00:00
+replace_on_upgrade: "false"
+sys_mod_count: "0"
+table: ""
+target_name: x_pd_integration.responder_fallback.enabled
+type: System Property
+update_domain: global
+update_guid: d63748b66ba94e59aba06f71953e792f
+update_guid_history: d63748b66ba94e59aba06f71953e792f:0
+update_set:
+  $:
+    display_value: ""
+view: ""

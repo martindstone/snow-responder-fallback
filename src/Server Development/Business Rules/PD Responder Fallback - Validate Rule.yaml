@@ -1,0 +1,84 @@
+$:
+  action: INSERT_OR_UPDATE
+action: INSERT_OR_UPDATE
+application:
+  $:
+    display_value: PagerDuty Incident Resolution Platform
+  _: 39a9d9664f834e00dd657bb28110c77b
+category: customer
+comments: ""
+name: sys_script_b1972aa6d0216fe79a28228008faf520
+payload:
+  record_update:
+    $:
+      sys_domain: global
+      table: sys_script
+    sys_script:
+      $:
+        action: INSERT_OR_UPDATE
+      abort_action: "false"
+      access: package_private
+      action_delete: "false"
+      action_insert: "true"
+      action_query: "false"
+      action_update: "true"
+      active: "true"
+      add_message: "false"
+      advanced: "true"
+      change_fields: "false"
+      client_callable: "false"
+      collection: x_pd_integration_responder_fallback
+      condition: ""
+      description: A fallback rule needs exactly one of fallback group and fallback
+        escalation policy ID, and groups linked to PagerDuty escalation
+        policies.
+      execute_function: "false"
+      is_rest: "false"
+      message: ""
+      name: PD Responder Fallback - Validate Rule
+      order: "100"
+      priority: "100"
+      rest_method: ""
+      rest_method_text: ""
+      rest_service: ""
+      rest_service_text: ""
+      rest_variables: ""
+      role_conditions: ""
+      script:
+        $ref: PD Responder Fallback - Validate Rule.js
+      sys_class_name: sys_script
+      sys_domain: global
+      sys_domain_path: /
+      sys_created_by: pd-responder-fallback
+      sys_created_on: 2026-12-07 04:00:00
+      sys_id: b1972aa6d0216fe79a28228008faf520
+      sys_mod_count: "0"
+      sys_name: PD Responder Fallback - Validate Rule
+      sys_package:
+        $:
+          display_value: PagerDuty Incident Resolution Platform
+          source: x_pd_integration
+        _: 39a9d9664f834e00dd657bb28110c77b
+      sys_policy: ""
+      sys_scope:
+        $:
+          display_value: PagerDuty Incident Resolution Platform
+        _: 39a9d9664f834e00dd657bb28110c77b
+      sys_update_name: sys_script_b1972aa6d0216fe79a28228008faf520
+      sys_updated_by: pd-responder-fallback
+      sys_updated_on: 2026-12-07 04:00:00
+      sys_overrides: ""
+      template: ""
+      when: before
+replace_on_upgrade: "false"
+sys_mod_count: "0"
+table: x_pd_integration_responder_fallback
+target_name: PD Responder Fallback - Validate Rule
+type: Business Rule
+update_domain: global
+update_guid: 7674b98494a3b35c96c747efed441f1e
+update_guid_history: 7674b98494a3b35c96c747efed441f1e:0
+update_set:
+  $:
+    display_value: ""
+view: ""
